@@ -15,9 +15,6 @@
 
 <br>
 
-[![paskuvan.png](https://i.postimg.cc/mDsf3hTf/paskuvan.png)](https://postimg.cc/XZQz4jZQ)
-
-
 
 ## 👩🏻‍💻 Frontend
 
@@ -28,7 +25,7 @@
 </p>
 
 
-## 🤖 Backend
+## 🤓 Backend
 
 <p>
 
@@ -53,6 +50,31 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel"/>
 
 </p>
+
+
+## 🤖 AI & Artificial Intelligence
+
+### AI Assistants & LLMs
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-000000?style=flat-square&logo=openai&logoColor=white)](https://chatgpt.com/)
+[![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://claude.ai/)
+
+### AI Coding & Development
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://www.anthropic.com/claude-code)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
+[![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)](https://cursor.com/)
+[![Lovable](https://img.shields.io/badge/Lovable-FF69B4?style=flat-square&logo=lovable&logoColor=white)](https://lovable.dev/)
+
+### AI Design & Creativity
+[![Figma AI](https://img.shields.io/badge/Figma_AI-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/ai/)
+[![Canva AI](https://img.shields.io/badge/Canva_AI-00C4CC?style=flat-square&logo=canva&logoColor=white)](https://www.canva.com/)
+
+### AI APIs & Machine Learning
+[![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)](https://platform.openai.com/)
+[![Anthropic API](https://img.shields.io/badge/Anthropic_API-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://console.anthropic.com/)
+[![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/)
+
 
 
 ## 📊 GitHub Stats 
